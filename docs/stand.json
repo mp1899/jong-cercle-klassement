@@ -1,6 +1,18 @@
 [
  {
   "pos": 1,
+  "ploeg": "Sportkring Roeselare",
+  "m": 14,
+  "w": 9,
+  "v": 1,
+  "g": 4,
+  "dv": 27,
+  "dt": 6,
+  "ds": 21,
+  "ptn": 31
+ },
+ {
+  "pos": 2,
   "ploeg": "FC Mandel United Izegem",
   "m": 13,
   "w": 9,
@@ -9,18 +21,6 @@
   "dv": 25,
   "dt": 12,
   "ds": 13,
-  "ptn": 28
- },
- {
-  "pos": 2,
-  "ploeg": "Sportkring Roeselare",
-  "m": 13,
-  "w": 8,
-  "v": 1,
-  "g": 4,
-  "dv": 24,
-  "dt": 5,
-  "ds": 19,
   "ptn": 28
  },
  {
@@ -36,7 +36,19 @@
   "ptn": 25
  },
  {
-  "pos": 4,
+  "pos": 3,
+  "ploeg": "Thes Sport Tessenderlo A",
+  "m": 14,
+  "w": 7,
+  "v": 3,
+  "g": 4,
+  "dv": 25,
+  "dt": 16,
+  "ds": 9,
+  "ptn": 25
+ },
+ {
+  "pos": 5,
   "ploeg": "K.F.C. Houtvenne A",
   "m": 13,
   "w": 7,
@@ -46,18 +58,6 @@
   "dt": 19,
   "ds": 4,
   "ptn": 23
- },
- {
-  "pos": 5,
-  "ploeg": "Thes Sport Tessenderlo A",
-  "m": 13,
-  "w": 6,
-  "v": 3,
-  "g": 4,
-  "dv": 21,
-  "dt": 15,
-  "ds": 6,
-  "ptn": 22
  },
  {
   "pos": 6,
@@ -98,29 +98,41 @@
  {
   "pos": 9,
   "ploeg": "KSK Heist A",
-  "m": 13,
+  "m": 14,
   "w": 5,
-  "v": 5,
+  "v": 6,
   "g": 3,
-  "dv": 25,
-  "dt": 18,
-  "ds": 7,
+  "dv": 26,
+  "dt": 21,
+  "ds": 5,
   "ptn": 18
  },
  {
   "pos": 9,
   "ploeg": "KFC Merelbeke",
-  "m": 13,
+  "m": 14,
   "w": 5,
-  "v": 5,
+  "v": 6,
   "g": 3,
-  "dv": 16,
-  "dt": 15,
-  "ds": 1,
+  "dv": 17,
+  "dt": 19,
+  "ds": -2,
   "ptn": 18
  },
  {
   "pos": 11,
+  "ploeg": "Koninklijke Lyra-Lierse",
+  "m": 14,
+  "w": 4,
+  "v": 7,
+  "g": 3,
+  "dv": 20,
+  "dt": 27,
+  "ds": -7,
+  "ptn": 15
+ },
+ {
+  "pos": 12,
   "ploeg": "R. Knokke FC",
   "m": 13,
   "w": 4,
@@ -132,31 +144,19 @@
   "ptn": 13
  },
  {
-  "pos": 12,
+  "pos": 13,
   "ploeg": "KVK.Tienen",
-  "m": 13,
+  "m": 14,
   "w": 3,
-  "v": 7,
+  "v": 8,
   "g": 3,
   "dv": 20,
-  "dt": 23,
-  "ds": -3,
+  "dt": 24,
+  "ds": -4,
   "ptn": 12
  },
  {
-  "pos": 12,
-  "ploeg": "Koninklijke Lyra-Lierse",
-  "m": 13,
-  "w": 3,
-  "v": 7,
-  "g": 3,
-  "dv": 19,
-  "dt": 27,
-  "ds": -8,
-  "ptn": 12
- },
- {
-  "pos": 12,
+  "pos": 13,
   "ploeg": "KVV Zelzate",
   "m": 13,
   "w": 3,
