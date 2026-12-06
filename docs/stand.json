@@ -2,17 +2,29 @@
  {
   "pos": 1,
   "ploeg": "Sportkring Roeselare",
-  "m": 14,
-  "w": 9,
+  "m": 15,
+  "w": 10,
   "v": 1,
   "g": 4,
-  "dv": 27,
-  "dt": 6,
-  "ds": 21,
-  "ptn": 31
+  "dv": 29,
+  "dt": 7,
+  "ds": 22,
+  "ptn": 34
  },
  {
   "pos": 2,
+  "ploeg": "Oud-Heverlee Leuven B",
+  "m": 15,
+  "w": 9,
+  "v": 2,
+  "g": 4,
+  "dv": 34,
+  "dt": 23,
+  "ds": 11,
+  "ptn": 31
+ },
+ {
+  "pos": 3,
   "ploeg": "FC Mandel United Izegem",
   "m": 14,
   "w": 9,
@@ -24,19 +36,19 @@
   "ptn": 28
  },
  {
-  "pos": 3,
-  "ploeg": "Oud-Heverlee Leuven B",
-  "m": 14,
+  "pos": 4,
+  "ploeg": "Thes Sport Tessenderlo A",
+  "m": 15,
   "w": 8,
-  "v": 2,
+  "v": 3,
   "g": 4,
-  "dv": 31,
-  "dt": 21,
+  "dv": 27,
+  "dt": 17,
   "ds": 10,
   "ptn": 28
  },
  {
-  "pos": 4,
+  "pos": 5,
   "ploeg": "K.F.C. Houtvenne A",
   "m": 14,
   "w": 8,
@@ -48,27 +60,15 @@
   "ptn": 26
  },
  {
-  "pos": 5,
-  "ploeg": "Thes Sport Tessenderlo A",
-  "m": 14,
-  "w": 7,
-  "v": 3,
-  "g": 4,
-  "dv": 25,
-  "dt": 16,
-  "ds": 9,
-  "ptn": 25
- },
- {
   "pos": 6,
   "ploeg": "Hoogstraten VV",
-  "m": 14,
+  "m": 15,
   "w": 6,
-  "v": 4,
+  "v": 5,
   "g": 4,
-  "dv": 30,
-  "dt": 23,
-  "ds": 7,
+  "dv": 32,
+  "dt": 26,
+  "ds": 6,
   "ptn": 22
  },
  {
@@ -86,13 +86,13 @@
  {
   "pos": 8,
   "ploeg": "KFC Dessel Sp. A",
-  "m": 14,
+  "m": 15,
   "w": 5,
-  "v": 4,
+  "v": 5,
   "g": 5,
-  "dv": 27,
-  "dt": 27,
-  "ds": 0,
+  "dv": 28,
+  "dt": 29,
+  "ds": -1,
   "ptn": 20
  },
  {
@@ -110,17 +110,29 @@
  {
   "pos": 9,
   "ploeg": "KFC Merelbeke",
-  "m": 14,
+  "m": 15,
   "w": 5,
-  "v": 6,
+  "v": 7,
   "g": 3,
   "dv": 17,
-  "dt": 19,
-  "ds": -2,
+  "dt": 21,
+  "ds": -4,
   "ptn": 18
  },
  {
   "pos": 11,
+  "ploeg": "KVV Zelzate",
+  "m": 15,
+  "w": 4,
+  "v": 7,
+  "g": 4,
+  "dv": 21,
+  "dt": 31,
+  "ds": -10,
+  "ptn": 16
+ },
+ {
+  "pos": 12,
   "ploeg": "Koninklijke Lyra-Lierse",
   "m": 14,
   "w": 4,
@@ -132,19 +144,19 @@
   "ptn": 15
  },
  {
-  "pos": 12,
+  "pos": 13,
   "ploeg": "Cercle Brugge K.S.V. B",
-  "m": 14,
+  "m": 15,
   "w": 3,
-  "v": 6,
+  "v": 7,
   "g": 5,
-  "dv": 20,
-  "dt": 30,
-  "ds": -10,
+  "dv": 21,
+  "dt": 32,
+  "ds": -11,
   "ptn": 14
  },
  {
-  "pos": 13,
+  "pos": 14,
   "ploeg": "R. Knokke FC",
   "m": 14,
   "w": 4,
@@ -153,18 +165,6 @@
   "dv": 15,
   "dt": 24,
   "ds": -9,
-  "ptn": 13
- },
- {
-  "pos": 14,
-  "ploeg": "KVV Zelzate",
-  "m": 14,
-  "w": 3,
-  "v": 7,
-  "g": 4,
-  "dv": 19,
-  "dt": 31,
-  "ds": -12,
   "ptn": 13
  },
  {
