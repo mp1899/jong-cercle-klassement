@@ -13,6 +13,18 @@
  },
  {
   "pos": 2,
+  "ploeg": "FC Mandel United Izegem",
+  "m": 15,
+  "w": 10,
+  "v": 4,
+  "g": 1,
+  "dv": 31,
+  "dt": 17,
+  "ds": 14,
+  "ptn": 31
+ },
+ {
+  "pos": 3,
   "ploeg": "Oud-Heverlee Leuven B",
   "m": 15,
   "w": 9,
@@ -22,18 +34,6 @@
   "dt": 23,
   "ds": 11,
   "ptn": 31
- },
- {
-  "pos": 3,
-  "ploeg": "FC Mandel United Izegem",
-  "m": 14,
-  "w": 9,
-  "v": 4,
-  "g": 1,
-  "dv": 27,
-  "dt": 15,
-  "ds": 12,
-  "ptn": 28
  },
  {
   "pos": 4,
@@ -50,17 +50,29 @@
  {
   "pos": 5,
   "ploeg": "K.F.C. Houtvenne A",
-  "m": 14,
+  "m": 15,
   "w": 8,
-  "v": 4,
+  "v": 5,
   "g": 2,
-  "dv": 24,
-  "dt": 19,
-  "ds": 5,
+  "dv": 25,
+  "dt": 21,
+  "ds": 4,
   "ptn": 26
  },
  {
   "pos": 6,
+  "ploeg": "Belisia Bilzen SV A",
+  "m": 15,
+  "w": 7,
+  "v": 6,
+  "g": 2,
+  "dv": 31,
+  "dt": 24,
+  "ds": 7,
+  "ptn": 23
+ },
+ {
+  "pos": 7,
   "ploeg": "Hoogstraten VV",
   "m": 15,
   "w": 6,
@@ -70,18 +82,6 @@
   "dt": 26,
   "ds": 6,
   "ptn": 22
- },
- {
-  "pos": 7,
-  "ploeg": "Belisia Bilzen SV A",
-  "m": 14,
-  "w": 6,
-  "v": 6,
-  "g": 2,
-  "dv": 24,
-  "dt": 24,
-  "ds": 0,
-  "ptn": 20
  },
  {
   "pos": 8,
@@ -98,13 +98,13 @@
  {
   "pos": 9,
   "ploeg": "KSK Heist A",
-  "m": 14,
+  "m": 15,
   "w": 5,
-  "v": 6,
+  "v": 7,
   "g": 3,
-  "dv": 26,
-  "dt": 21,
-  "ds": 5,
+  "dv": 28,
+  "dt": 25,
+  "ds": 3,
   "ptn": 18
  },
  {
@@ -121,6 +121,18 @@
  },
  {
   "pos": 11,
+  "ploeg": "R. Knokke FC",
+  "m": 15,
+  "w": 5,
+  "v": 9,
+  "g": 1,
+  "dv": 17,
+  "dt": 24,
+  "ds": -7,
+  "ptn": 16
+ },
+ {
+  "pos": 12,
   "ploeg": "KVV Zelzate",
   "m": 15,
   "w": 4,
@@ -132,19 +144,31 @@
   "ptn": 16
  },
  {
-  "pos": 12,
-  "ploeg": "Koninklijke Lyra-Lierse",
-  "m": 14,
+  "pos": 13,
+  "ploeg": "KVK.Tienen",
+  "m": 15,
   "w": 4,
-  "v": 7,
+  "v": 8,
   "g": 3,
-  "dv": 20,
-  "dt": 27,
-  "ds": -7,
+  "dv": 22,
+  "dt": 25,
+  "ds": -3,
   "ptn": 15
  },
  {
   "pos": 13,
+  "ploeg": "Koninklijke Lyra-Lierse",
+  "m": 15,
+  "w": 4,
+  "v": 8,
+  "g": 3,
+  "dv": 20,
+  "dt": 29,
+  "ds": -9,
+  "ptn": 15
+ },
+ {
+  "pos": 15,
   "ploeg": "Cercle Brugge K.S.V. B",
   "m": 15,
   "w": 3,
@@ -156,39 +180,15 @@
   "ptn": 14
  },
  {
-  "pos": 14,
-  "ploeg": "R. Knokke FC",
-  "m": 14,
-  "w": 4,
-  "v": 9,
-  "g": 1,
-  "dv": 15,
-  "dt": 24,
-  "ds": -9,
-  "ptn": 13
- },
- {
-  "pos": 15,
-  "ploeg": "KVK.Tienen",
-  "m": 14,
-  "w": 3,
-  "v": 8,
-  "g": 3,
-  "dv": 20,
-  "dt": 24,
-  "ds": -4,
-  "ptn": 12
- },
- {
   "pos": 16,
   "ploeg": "Racing Club Harelbeke",
-  "m": 14,
+  "m": 15,
   "w": 2,
-  "v": 10,
+  "v": 11,
   "g": 2,
   "dv": 10,
-  "dt": 35,
-  "ds": -25,
+  "dt": 42,
+  "ds": -32,
   "ptn": 8
  }
 ]
